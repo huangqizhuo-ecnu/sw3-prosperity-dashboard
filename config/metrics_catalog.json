@@ -1,0 +1,2893 @@
+{
+  "schema_version": 1,
+  "history_start": "2026-01-01",
+  "mappings": [
+    {
+      "sw1": "电子",
+      "sw2": "半导体",
+      "sw3": "数字芯片设计",
+      "indicator_name": "DDR4（8Gb，3200Mbps）现货均价",
+      "wind_code": "B7844702",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "电子",
+      "sw2": "半导体",
+      "sw3": "数字芯片设计",
+      "indicator_name": "DDR3（4Gb，1600MHz）现货均价",
+      "wind_code": "S5616549",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "电子",
+      "sw2": "半导体",
+      "sw3": "半导体设备",
+      "indicator_name": "DDR4（8Gb，3200Mbps）现货均价",
+      "wind_code": "B7844702",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "电子",
+      "sw2": "元件",
+      "sw3": "印制电路板",
+      "indicator_name": "阴极铜连续期货收盘价",
+      "wind_code": "S0031877",
+      "weekly_rule": "日转周均",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "电子",
+      "sw2": "消费电子",
+      "sw3": "消费电子零部件及组装",
+      "indicator_name": "阴极铜连续期货收盘价",
+      "wind_code": "S0031877",
+      "weekly_rule": "日转周均",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "电子",
+      "sw2": "消费电子",
+      "sw3": "消费电子零部件及组装",
+      "indicator_name": "铝连续期货收盘价",
+      "wind_code": "S0031874",
+      "weekly_rule": "日转周均",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "计算机",
+      "sw2": "计算机设备",
+      "sw3": "其他计算机设备",
+      "indicator_name": "DDR4（8Gb，3200Mbps）现货均价",
+      "wind_code": "B7844702",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "计算机",
+      "sw2": "计算机设备",
+      "sw3": "其他计算机设备",
+      "indicator_name": "DDR3（4Gb，1600MHz）现货均价",
+      "wind_code": "S5616549",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "通信",
+      "sw2": "通信设备",
+      "sw3": "通信线缆及配套",
+      "indicator_name": "阴极铜连续期货收盘价",
+      "wind_code": "S0031877",
+      "weekly_rule": "日转周均",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "通信",
+      "sw2": "通信设备",
+      "sw3": "通信线缆及配套",
+      "indicator_name": "线型低密度聚乙烯连续期货收盘价",
+      "wind_code": "S0031869",
+      "weekly_rule": "日转周均",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "传媒",
+      "sw2": "影视院线",
+      "sw3": "院线",
+      "indicator_name": "全国电影票房收入",
+      "wind_code": "S6637039",
+      "weekly_rule": "日转周合计",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "传媒",
+      "sw2": "影视院线",
+      "sw3": "院线",
+      "indicator_name": "全国电影观影人次",
+      "wind_code": "S6637041",
+      "weekly_rule": "日转周合计",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "传媒",
+      "sw2": "影视院线",
+      "sw3": "院线",
+      "indicator_name": "全国电影上映场次",
+      "wind_code": "S6637040",
+      "weekly_rule": "日转周合计",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "传媒",
+      "sw2": "影视院线",
+      "sw3": "影视动漫制作",
+      "indicator_name": "全国电影票房收入",
+      "wind_code": "S6637039",
+      "weekly_rule": "日转周合计",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "光伏设备",
+      "sw3": "硅料硅片",
+      "indicator_name": "光伏SPI硅片分项",
+      "wind_code": "S5125930",
+      "weekly_rule": "原生周度",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "光伏设备",
+      "sw3": "硅料硅片",
+      "indicator_name": "光伏SPI多晶硅分项",
+      "wind_code": "S5125931",
+      "weekly_rule": "原生周度",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "光伏设备",
+      "sw3": "硅料硅片",
+      "indicator_name": "工业硅期货收盘价",
+      "wind_code": "SI.GFE",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "光伏设备",
+      "sw3": "硅料硅片",
+      "indicator_name": "多晶硅期货收盘价",
+      "wind_code": "PS.GFE",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "光伏设备",
+      "sw3": "光伏电池组件",
+      "indicator_name": "光伏SPI组件分项",
+      "wind_code": "S5125928",
+      "weekly_rule": "原生周度",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "光伏设备",
+      "sw3": "光伏电池组件",
+      "indicator_name": "光伏SPI电池片分项",
+      "wind_code": "S5125929",
+      "weekly_rule": "原生周度",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "光伏设备",
+      "sw3": "光伏辅材",
+      "indicator_name": "光伏SPI组件分项",
+      "wind_code": "S5125928",
+      "weekly_rule": "原生周度",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "光伏设备",
+      "sw3": "光伏辅材",
+      "indicator_name": "铝连续期货收盘价",
+      "wind_code": "S0031874",
+      "weekly_rule": "日转周均",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "电池",
+      "sw3": "锂电池",
+      "indicator_name": "国产电池级碳酸锂价格（99.5%）",
+      "wind_code": "S5811336",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "电池",
+      "sw3": "锂电池",
+      "indicator_name": "国产氢氧化锂价格（56.5%）",
+      "wind_code": "S5811337",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "电池",
+      "sw3": "锂电池",
+      "indicator_name": "LME三个月镍收盘价",
+      "wind_code": "S0147008",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "电池",
+      "sw3": "锂电池",
+      "indicator_name": "阴极铜连续期货收盘价",
+      "wind_code": "S0031877",
+      "weekly_rule": "日转周均",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "电池",
+      "sw3": "锂电池",
+      "indicator_name": "碳酸锂期货收盘价",
+      "wind_code": "LC.GFE",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "电池",
+      "sw3": "锂电池",
+      "indicator_name": "镍期货收盘价",
+      "wind_code": "NI.SHF",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "电池",
+      "sw3": "电池化学品",
+      "indicator_name": "国产电池级碳酸锂价格（99.5%）",
+      "wind_code": "S5811336",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "电池",
+      "sw3": "电池化学品",
+      "indicator_name": "国产氢氧化锂价格（56.5%）",
+      "wind_code": "S5811337",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "电池",
+      "sw3": "电池化学品",
+      "indicator_name": "LME三个月镍收盘价",
+      "wind_code": "S0147008",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "电池",
+      "sw3": "电池化学品",
+      "indicator_name": "碳酸锂期货收盘价",
+      "wind_code": "LC.GFE",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "电力设备",
+      "sw2": "电池",
+      "sw3": "电池化学品",
+      "indicator_name": "镍期货收盘价",
+      "wind_code": "NI.SHF",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "能源金属",
+      "sw3": "锂",
+      "indicator_name": "国产电池级碳酸锂价格（99.5%）",
+      "wind_code": "S5811336",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "能源金属",
+      "sw3": "锂",
+      "indicator_name": "国产氢氧化锂价格（56.5%）",
+      "wind_code": "S5811337",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "能源金属",
+      "sw3": "锂",
+      "indicator_name": "碳酸锂期货收盘价",
+      "wind_code": "LC.GFE",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "工业金属",
+      "sw3": "铜",
+      "indicator_name": "LME三个月铜收盘价",
+      "wind_code": "S0147010",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "工业金属",
+      "sw3": "铜",
+      "indicator_name": "阴极铜连续期货收盘价",
+      "wind_code": "S0031877",
+      "weekly_rule": "日转周均",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "工业金属",
+      "sw3": "铝",
+      "indicator_name": "LME三个月铝收盘价",
+      "wind_code": "S0147007",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "工业金属",
+      "sw3": "铝",
+      "indicator_name": "铝连续期货收盘价",
+      "wind_code": "S0031874",
+      "weekly_rule": "日转周均",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "工业金属",
+      "sw3": "铝",
+      "indicator_name": "氧化铝期货收盘价",
+      "wind_code": "AO.SHF",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "工业金属",
+      "sw3": "铅锌",
+      "indicator_name": "LME三个月锌收盘价",
+      "wind_code": "S0029758",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "工业金属",
+      "sw3": "铅锌",
+      "indicator_name": "LME三个月铅收盘价",
+      "wind_code": "S0147009",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "工业金属",
+      "sw3": "铅锌",
+      "indicator_name": "锌连续期货收盘价",
+      "wind_code": "S0031878",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "工业金属",
+      "sw3": "铅锌",
+      "indicator_name": "南华铅指数",
+      "wind_code": "S0200869",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "贵金属",
+      "sw3": "黄金",
+      "indicator_name": "COMEX黄金连续期货收盘价",
+      "wind_code": "S0069669",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "贵金属",
+      "sw3": "黄金",
+      "indicator_name": "黄金期货收盘价（连三）",
+      "wind_code": "S0031868",
+      "weekly_rule": "日转周均",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "小金属",
+      "sw3": "稀土",
+      "indicator_name": "中国稀土价格指数",
+      "wind_code": "S6949588",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "金属新材料",
+      "sw3": "磁性材料",
+      "indicator_name": "中国稀土价格指数",
+      "wind_code": "S6949588",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "煤炭",
+      "sw2": "煤炭开采",
+      "sw3": "动力煤",
+      "indicator_name": "秦皇岛港动力煤平仓价（Q5500）",
+      "wind_code": "S5101377",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "煤炭",
+      "sw2": "煤炭开采",
+      "sw3": "焦煤",
+      "indicator_name": "焦煤连续期货收盘价",
+      "wind_code": "S0179528",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "煤炭",
+      "sw2": "煤炭开采",
+      "sw3": "焦煤",
+      "indicator_name": "南华焦煤指数",
+      "wind_code": "S0200875",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "煤炭",
+      "sw2": "煤炭开采",
+      "sw3": "焦煤",
+      "indicator_name": "焦炭连续期货收盘价",
+      "wind_code": "S0149294",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "煤炭",
+      "sw2": "焦炭Ⅱ",
+      "sw3": "焦炭Ⅲ",
+      "indicator_name": "焦炭连续期货收盘价",
+      "wind_code": "S0149294",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "煤炭",
+      "sw2": "焦炭Ⅱ",
+      "sw3": "焦炭Ⅲ",
+      "indicator_name": "焦煤连续期货收盘价",
+      "wind_code": "S0179528",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "煤炭",
+      "sw2": "焦炭Ⅱ",
+      "sw3": "焦炭Ⅲ",
+      "indicator_name": "南华焦炭指数",
+      "wind_code": "S0200868",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "煤炭",
+      "sw2": "焦炭Ⅱ",
+      "sw3": "焦炭Ⅲ",
+      "indicator_name": "南华焦煤指数",
+      "wind_code": "S0200875",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "钢铁",
+      "sw2": "冶钢原料",
+      "sw3": "铁矿石",
+      "indicator_name": "铁矿石连续期货收盘价",
+      "wind_code": "S0186247",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "钢铁",
+      "sw2": "冶钢原料",
+      "sw3": "铁矿石",
+      "indicator_name": "全国铁矿石港口库存量",
+      "wind_code": "S0110152",
+      "weekly_rule": "原生周度",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "钢铁",
+      "sw2": "冶钢原料",
+      "sw3": "铁矿石",
+      "indicator_name": "全国主要钢厂螺纹钢周产量",
+      "wind_code": "S5713307",
+      "weekly_rule": "原生周度",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "钢铁",
+      "sw2": "普钢",
+      "sw3": "长材",
+      "indicator_name": "全国主要钢厂螺纹钢周产量",
+      "wind_code": "S5713307",
+      "weekly_rule": "原生周度",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "钢铁",
+      "sw2": "普钢",
+      "sw3": "长材",
+      "indicator_name": "螺纹钢连续期货收盘价",
+      "wind_code": "S0074728",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "钢铁",
+      "sw2": "普钢",
+      "sw3": "长材",
+      "indicator_name": "唐山钢坯库存量",
+      "wind_code": "S5707600",
+      "weekly_rule": "原生周度",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "钢铁",
+      "sw2": "普钢",
+      "sw3": "长材",
+      "indicator_name": "全国钢坯价格",
+      "wind_code": "S5714972",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "基础化工",
+      "sw2": "化学原料",
+      "sw3": "纯碱",
+      "indicator_name": "纯碱连续期货收盘价",
+      "wind_code": "S0269046",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "基础化工",
+      "sw2": "化学原料",
+      "sw3": "纯碱",
+      "indicator_name": "玻璃连续期货收盘价",
+      "wind_code": "S0177554",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "基础化工",
+      "sw2": "化学纤维",
+      "sw3": "涤纶",
+      "indicator_name": "江浙涤纶长丝下游织机开工率",
+      "wind_code": "S5446174",
+      "weekly_rule": "原生周度",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "基础化工",
+      "sw2": "化学纤维",
+      "sw3": "涤纶",
+      "indicator_name": "精对苯二甲酸(PTA)连续期货收盘价",
+      "wind_code": "S0031879",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "基础化工",
+      "sw2": "化学纤维",
+      "sw3": "涤纶",
+      "indicator_name": "短纤期货收盘价",
+      "wind_code": "PF.CZC",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "基础化工",
+      "sw2": "化学纤维",
+      "sw3": "涤纶",
+      "indicator_name": "对二甲苯期货收盘价",
+      "wind_code": "PX.CZC",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "基础化工",
+      "sw2": "农化制品",
+      "sw3": "氮肥",
+      "indicator_name": "尿素期货收盘价",
+      "wind_code": "UR.CZC",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "汽车",
+      "sw2": "汽车零部件",
+      "sw3": "轮胎轮毂",
+      "indicator_name": "天然橡胶连续期货收盘价",
+      "wind_code": "S0031881",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "汽车",
+      "sw2": "汽车零部件",
+      "sw3": "轮胎轮毂",
+      "indicator_name": "铝连续期货收盘价",
+      "wind_code": "S0031874",
+      "weekly_rule": "日转周均",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "汽车",
+      "sw2": "汽车零部件",
+      "sw3": "轮胎轮毂",
+      "indicator_name": "乘用车当周日均批发量",
+      "wind_code": "S6126411",
+      "weekly_rule": "当周日均",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "汽车",
+      "sw2": "汽车零部件",
+      "sw3": "轮胎轮毂",
+      "indicator_name": "丁二烯橡胶期货收盘价",
+      "wind_code": "BR.SHF",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "建筑材料",
+      "sw2": "水泥",
+      "sw3": "水泥制造",
+      "indicator_name": "全国水泥发运率",
+      "wind_code": "D1081308",
+      "weekly_rule": "原生周度",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "建筑材料",
+      "sw2": "水泥",
+      "sw3": "水泥制造",
+      "indicator_name": "中国水泥价格指数",
+      "wind_code": "S5914515",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "建筑材料",
+      "sw2": "水泥",
+      "sw3": "水泥制造",
+      "indicator_name": "秦皇岛港动力煤平仓价（Q5500）",
+      "wind_code": "S5101377",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "建筑材料",
+      "sw2": "玻璃玻纤",
+      "sw3": "玻璃制造",
+      "indicator_name": "玻璃连续期货收盘价",
+      "wind_code": "S0177554",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "建筑材料",
+      "sw2": "玻璃玻纤",
+      "sw3": "玻璃制造",
+      "indicator_name": "南华玻璃指数",
+      "wind_code": "S0200872",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "建筑材料",
+      "sw2": "玻璃玻纤",
+      "sw3": "玻璃制造",
+      "indicator_name": "纯碱连续期货收盘价",
+      "wind_code": "S0269046",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "公用事业",
+      "sw2": "电力",
+      "sw3": "火力发电",
+      "indicator_name": "秦皇岛港动力煤平仓价（Q5500）",
+      "wind_code": "S5101377",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "公用事业",
+      "sw2": "电力",
+      "sw3": "火力发电",
+      "indicator_name": "三峡水库入库流量",
+      "wind_code": "S5110944",
+      "weekly_rule": "日转周均",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "公用事业",
+      "sw2": "电力",
+      "sw3": "水力发电",
+      "indicator_name": "三峡水库入库流量",
+      "wind_code": "S5110944",
+      "weekly_rule": "日转周均",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "交通运输",
+      "sw2": "物流",
+      "sw3": "快递",
+      "indicator_name": "全国邮政快递揽收量",
+      "wind_code": "W9532619",
+      "weekly_rule": "原生周度",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "交通运输",
+      "sw2": "航运港口",
+      "sw3": "航运",
+      "indicator_name": "上海出口集装箱运价指数（SCFI）",
+      "wind_code": "S0114089",
+      "weekly_rule": "原生周度",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "交通运输",
+      "sw2": "航运港口",
+      "sw3": "航运",
+      "indicator_name": "波罗的海干散货指数（BDI）",
+      "wind_code": "S0031550",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "交通运输",
+      "sw2": "航运港口",
+      "sw3": "航运",
+      "indicator_name": "燃料油连续期货收盘价",
+      "wind_code": "S0031870",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "交通运输",
+      "sw2": "航运港口",
+      "sw3": "航运",
+      "indicator_name": "集运指数(欧线)期货收盘价",
+      "wind_code": "EC.INE",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "交通运输",
+      "sw2": "航运港口",
+      "sw3": "港口",
+      "indicator_name": "上海出口集装箱运价指数（SCFI）",
+      "wind_code": "S0114089",
+      "weekly_rule": "原生周度",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "交通运输",
+      "sw2": "航运港口",
+      "sw3": "港口",
+      "indicator_name": "波罗的海干散货指数（BDI）",
+      "wind_code": "S0031550",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "交通运输",
+      "sw2": "航空机场",
+      "sw3": "航空运输",
+      "indicator_name": "国内航班执行架次（不含港澳台）",
+      "wind_code": "Z0164070",
+      "weekly_rule": "日转周合计",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "交通运输",
+      "sw2": "航空机场",
+      "sw3": "航空运输",
+      "indicator_name": "布伦特原油连续期货结算价",
+      "wind_code": "S0031525",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "交通运输",
+      "sw2": "航空机场",
+      "sw3": "机场",
+      "indicator_name": "国内航班执行架次（不含港澳台）",
+      "wind_code": "Z0164070",
+      "weekly_rule": "日转周合计",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "养殖业",
+      "sw3": "生猪养殖",
+      "indicator_name": "自繁自养生猪养殖利润",
+      "wind_code": "S5021738",
+      "weekly_rule": "原生周度",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "养殖业",
+      "sw3": "生猪养殖",
+      "indicator_name": "豆粕连续期货收盘价",
+      "wind_code": "S0031865",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "养殖业",
+      "sw3": "生猪养殖",
+      "indicator_name": "黄玉米连续期货收盘价",
+      "wind_code": "S0031876",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "养殖业",
+      "sw3": "生猪养殖",
+      "indicator_name": "生猪期货收盘价",
+      "wind_code": "LH.DCE",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "养殖业",
+      "sw3": "肉鸡养殖",
+      "indicator_name": "豆粕连续期货收盘价",
+      "wind_code": "S0031865",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "养殖业",
+      "sw3": "肉鸡养殖",
+      "indicator_name": "黄玉米连续期货收盘价",
+      "wind_code": "S0031876",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "渔业",
+      "sw3": "水产养殖",
+      "indicator_name": "南华菜籽粕指数",
+      "wind_code": "S0200874",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "渔业",
+      "sw3": "水产养殖",
+      "indicator_name": "豆粕连续期货收盘价",
+      "wind_code": "S0031865",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "食品饮料",
+      "sw2": "饮料乳品",
+      "sw3": "乳品",
+      "indicator_name": "主产区生鲜乳平均价",
+      "wind_code": "S0143880",
+      "weekly_rule": "原生周度",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "家用电器",
+      "sw2": "白色家电",
+      "sw3": "空调",
+      "indicator_name": "阴极铜连续期货收盘价",
+      "wind_code": "S0031877",
+      "weekly_rule": "日转周均",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "家用电器",
+      "sw2": "白色家电",
+      "sw3": "空调",
+      "indicator_name": "铝连续期货收盘价",
+      "wind_code": "S0031874",
+      "weekly_rule": "日转周均",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "家用电器",
+      "sw2": "白色家电",
+      "sw3": "冰洗",
+      "indicator_name": "阴极铜连续期货收盘价",
+      "wind_code": "S0031877",
+      "weekly_rule": "日转周均",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "家用电器",
+      "sw2": "白色家电",
+      "sw3": "冰洗",
+      "indicator_name": "铝连续期货收盘价",
+      "wind_code": "S0031874",
+      "weekly_rule": "日转周均",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "社会服务",
+      "sw2": "酒店餐饮",
+      "sw3": "酒店",
+      "indicator_name": "国内航班执行架次（不含港澳台）",
+      "wind_code": "Z0164070",
+      "weekly_rule": "日转周合计",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "社会服务",
+      "sw2": "酒店餐饮",
+      "sw3": "酒店",
+      "indicator_name": "海南旅游消费价格总指数",
+      "wind_code": "S6707054",
+      "weekly_rule": "原生周度",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "医药生物",
+      "sw2": "化学制药",
+      "sw3": "原料药",
+      "indicator_name": "国产维生素E市场报价（50%）",
+      "wind_code": "S0106875",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "非银金融",
+      "sw2": "证券Ⅱ",
+      "sw3": "证券Ⅲ",
+      "indicator_name": "融资融券余额",
+      "wind_code": "M0075992",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "非银金融",
+      "sw2": "证券Ⅱ",
+      "sw3": "证券Ⅲ",
+      "indicator_name": "融资融券交易金额",
+      "wind_code": "M0075989",
+      "weekly_rule": "日转周均",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "非银金融",
+      "sw2": "证券Ⅱ",
+      "sw3": "证券Ⅲ",
+      "indicator_name": "万得全A成交额",
+      "wind_code": "881001.WI",
+      "weekly_rule": "日转周均",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "非银金融",
+      "sw2": "保险Ⅱ",
+      "sw3": "保险Ⅲ",
+      "indicator_name": "中债国债到期收益率:10年",
+      "wind_code": "S0059749",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "非银金融",
+      "sw2": "保险Ⅱ",
+      "sw3": "保险Ⅲ",
+      "indicator_name": "中债国债到期收益率:30年",
+      "wind_code": "S0059752",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "基础化工",
+      "sw2": "化学原料",
+      "sw3": "氯碱",
+      "indicator_name": "PVC期货收盘价",
+      "wind_code": "V.DCE",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "基础化工",
+      "sw2": "化学原料",
+      "sw3": "氯碱",
+      "indicator_name": "烧碱期货收盘价",
+      "wind_code": "SH.CZC",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "饲料",
+      "sw3": "畜禽饲料",
+      "indicator_name": "黄玉米连续期货收盘价",
+      "wind_code": "S0031876",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "饲料",
+      "sw3": "畜禽饲料",
+      "indicator_name": "豆粕连续期货收盘价",
+      "wind_code": "S0031865",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "饲料",
+      "sw3": "畜禽饲料",
+      "indicator_name": "南华菜籽粕指数",
+      "wind_code": "S0200874",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "种植业",
+      "sw3": "粮食种植",
+      "indicator_name": "黄玉米连续期货收盘价",
+      "wind_code": "S0031876",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "种植业",
+      "sw3": "粮食种植",
+      "indicator_name": "黄大豆1号连续期货收盘价",
+      "wind_code": "S0031875",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "农产品加工",
+      "sw3": "粮油加工",
+      "indicator_name": "豆粕连续期货收盘价",
+      "wind_code": "S0031865",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "农产品加工",
+      "sw3": "粮油加工",
+      "indicator_name": "棕榈油连续期货收盘价",
+      "wind_code": "S0031866",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "农产品加工",
+      "sw3": "粮油加工",
+      "indicator_name": "黄大豆2号连续期货收盘价",
+      "wind_code": "S0031867",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "农产品加工",
+      "sw3": "粮油加工",
+      "indicator_name": "菜籽油连续期货收盘价",
+      "wind_code": "S0031873",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "农产品加工",
+      "sw3": "粮油加工",
+      "indicator_name": "黄玉米连续期货收盘价",
+      "wind_code": "S0031876",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "农林牧渔",
+      "sw2": "农产品加工",
+      "sw3": "粮油加工",
+      "indicator_name": "花生期货收盘价",
+      "wind_code": "PK.CZC",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "纺织服饰",
+      "sw2": "纺织制造",
+      "sw3": "棉纺",
+      "indicator_name": "棉花连续期货收盘价",
+      "wind_code": "S0031871",
+      "weekly_rule": "日转周均",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "纺织服饰",
+      "sw2": "纺织制造",
+      "sw3": "棉纺",
+      "indicator_name": "棉纱期货收盘价",
+      "wind_code": "CY.CZC",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "贵金属",
+      "sw3": "白银",
+      "indicator_name": "COMEX白银连续期货收盘价",
+      "wind_code": "S0069670",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "贵金属",
+      "sw3": "白银",
+      "indicator_name": "南华白银指数",
+      "wind_code": "S0200871",
+      "weekly_rule": "日转周末",
+      "representativeness": "强"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "能源金属",
+      "sw3": "镍",
+      "indicator_name": "LME三个月镍收盘价",
+      "wind_code": "S0147008",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "能源金属",
+      "sw3": "镍",
+      "indicator_name": "镍期货收盘价",
+      "wind_code": "NI.SHF",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "小金属",
+      "sw3": "其他小金属",
+      "indicator_name": "LME三个月锡收盘价",
+      "wind_code": "S0029766",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "有色金属",
+      "sw2": "小金属",
+      "sw3": "其他小金属",
+      "indicator_name": "锡期货收盘价",
+      "wind_code": "SN.SHF",
+      "weekly_rule": "日转周末",
+      "representativeness": "弱"
+    },
+    {
+      "sw1": "轻工制造",
+      "sw2": "造纸",
+      "sw3": "大宗用纸",
+      "indicator_name": "中国白卡纸价格指数",
+      "wind_code": "S5502183",
+      "weekly_rule": "原生周度",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "轻工制造",
+      "sw2": "造纸",
+      "sw3": "大宗用纸",
+      "indicator_name": "玖龙纸业瓦楞纸出厂均价",
+      "wind_code": "S5502157",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "轻工制造",
+      "sw2": "造纸",
+      "sw3": "大宗用纸",
+      "indicator_name": "纸浆期货收盘价",
+      "wind_code": "SP.SHF",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "轻工制造",
+      "sw2": "包装印刷",
+      "sw3": "纸包装",
+      "indicator_name": "中国白卡纸价格指数",
+      "wind_code": "S5502183",
+      "weekly_rule": "原生周度",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "轻工制造",
+      "sw2": "包装印刷",
+      "sw3": "纸包装",
+      "indicator_name": "玖龙纸业瓦楞纸出厂均价",
+      "wind_code": "S5502157",
+      "weekly_rule": "日转周末",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "房地产",
+      "sw2": "房地产开发",
+      "sw3": "住宅开发",
+      "indicator_name": "30大中城市商品房成交面积",
+      "wind_code": "S2707380",
+      "weekly_rule": "日转周合计",
+      "representativeness": "中"
+    },
+    {
+      "sw1": "房地产",
+      "sw2": "房地产服务",
+      "sw3": "房产租赁经纪",
+      "indicator_name": "30大中城市商品房成交面积",
+      "wind_code": "S2707380",
+      "weekly_rule": "日转周合计",
+      "representativeness": "弱"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "ind_001",
+      "wind_code": "B7844702",
+      "name": "DDR4（8Gb，3200Mbps）现货均价",
+      "weekly_rule": "日转周末",
+      "unit": "美元",
+      "scale": 1.0,
+      "orig_desc": "全球:现货平均价:DRAM:DDR4(8Gb(1Gx8),3200Mbps)（美元）",
+      "sw3_list": [
+        "电子/半导体/数字芯片设计",
+        "电子/半导体/半导体设备",
+        "计算机/计算机设备/其他计算机设备"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_002",
+      "wind_code": "S5616549",
+      "name": "DDR3（4Gb，1600MHz）现货均价",
+      "weekly_rule": "日转周末",
+      "unit": "美元",
+      "scale": 1.0,
+      "orig_desc": "全球:现货平均价:DRAM:DDR3(4Gb(512Mx8),1600MHz)（美元）",
+      "sw3_list": [
+        "电子/半导体/数字芯片设计",
+        "计算机/计算机设备/其他计算机设备"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_003",
+      "wind_code": "S0031877",
+      "name": "阴极铜连续期货收盘价",
+      "weekly_rule": "日转周均",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):阴极铜（元/吨）",
+      "sw3_list": [
+        "电子/元件/印制电路板",
+        "电子/消费电子/消费电子零部件及组装",
+        "通信/通信设备/通信线缆及配套",
+        "电力设备/电池/锂电池",
+        "有色金属/工业金属/铜",
+        "家用电器/白色家电/空调",
+        "家用电器/白色家电/冰洗"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "CU00.SHF",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_004",
+      "wind_code": "S0031874",
+      "name": "铝连续期货收盘价",
+      "weekly_rule": "日转周均",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):铝（元/吨）",
+      "sw3_list": [
+        "电子/消费电子/消费电子零部件及组装",
+        "电力设备/光伏设备/光伏辅材",
+        "有色金属/工业金属/铝",
+        "汽车/汽车零部件/轮胎轮毂",
+        "家用电器/白色家电/空调",
+        "家用电器/白色家电/冰洗"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "AL00.SHF",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_005",
+      "wind_code": "S0031869",
+      "name": "线型低密度聚乙烯连续期货收盘价",
+      "weekly_rule": "日转周均",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):线型低密度聚乙烯(LLDPE)（元/吨）",
+      "sw3_list": [
+        "通信/通信设备/通信线缆及配套"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "L00.DCE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_006",
+      "wind_code": "S6637039",
+      "name": "全国电影票房收入",
+      "weekly_rule": "日转周合计",
+      "unit": "万元",
+      "scale": 1.0,
+      "orig_desc": "中国:票房收入:电影（万元）",
+      "sw3_list": [
+        "传媒/影视院线/院线",
+        "传媒/影视院线/影视动漫制作"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_007",
+      "wind_code": "S6637041",
+      "name": "全国电影观影人次",
+      "weekly_rule": "日转周合计",
+      "unit": "万人次",
+      "scale": 1.0,
+      "orig_desc": "中国:观影人次:电影（万人次）",
+      "sw3_list": [
+        "传媒/影视院线/院线"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_008",
+      "wind_code": "S6637040",
+      "name": "全国电影上映场次",
+      "weekly_rule": "日转周合计",
+      "unit": "万次",
+      "scale": 1.0,
+      "orig_desc": "中国:上映场次:电影（万次）",
+      "sw3_list": [
+        "传媒/影视院线/院线"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_009",
+      "wind_code": "S5125930",
+      "name": "光伏SPI硅片分项",
+      "weekly_rule": "原生周度",
+      "unit": "2014年5月30日=100",
+      "scale": 1.0,
+      "orig_desc": "光伏行业综合价格指数(SPI):硅片（2014年5月30日=100）",
+      "sw3_list": [
+        "电力设备/光伏设备/硅料硅片"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_010",
+      "wind_code": "S5125931",
+      "name": "光伏SPI多晶硅分项",
+      "weekly_rule": "原生周度",
+      "unit": "2014年5月30日=100",
+      "scale": 1.0,
+      "orig_desc": "光伏行业综合价格指数(SPI):多晶硅（2014年5月30日=100）",
+      "sw3_list": [
+        "电力设备/光伏设备/硅料硅片"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_011",
+      "wind_code": "SI.GFE",
+      "name": "工业硅期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "GFEX工业硅（元/吨）",
+      "sw3_list": [
+        "电力设备/光伏设备/硅料硅片"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "SI00.GFE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_012",
+      "wind_code": "PS.GFE",
+      "name": "多晶硅期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "GFEX多晶硅（元/吨）",
+      "sw3_list": [
+        "电力设备/光伏设备/硅料硅片"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "PS00.GFE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_013",
+      "wind_code": "S5125928",
+      "name": "光伏SPI组件分项",
+      "weekly_rule": "原生周度",
+      "unit": "2014年5月30日=100",
+      "scale": 1.0,
+      "orig_desc": "光伏行业综合价格指数(SPI):组件（2014年5月30日=100）",
+      "sw3_list": [
+        "电力设备/光伏设备/光伏电池组件",
+        "电力设备/光伏设备/光伏辅材"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_014",
+      "wind_code": "S5125929",
+      "name": "光伏SPI电池片分项",
+      "weekly_rule": "原生周度",
+      "unit": "2014年5月30日=100",
+      "scale": 1.0,
+      "orig_desc": "光伏行业综合价格指数(SPI):电池片（2014年5月30日=100）",
+      "sw3_list": [
+        "电力设备/光伏设备/光伏电池组件"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_015",
+      "wind_code": "S5811336",
+      "name": "国产电池级碳酸锂价格（99.5%）",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "中国:价格:碳酸锂(电池级,99.5%,国产)（元/吨）",
+      "sw3_list": [
+        "电力设备/电池/锂电池",
+        "电力设备/电池/电池化学品",
+        "有色金属/能源金属/锂"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_016",
+      "wind_code": "S5811337",
+      "name": "国产氢氧化锂价格（56.5%）",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "中国:价格:氢氧化锂(56.5%,国产)（元/吨）",
+      "sw3_list": [
+        "电力设备/电池/锂电池",
+        "电力设备/电池/电池化学品",
+        "有色金属/能源金属/锂"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_017",
+      "wind_code": "S0147008",
+      "name": "LME三个月镍收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "美元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价:LME3个月镍（美元/吨）",
+      "sw3_list": [
+        "电力设备/电池/锂电池",
+        "电力设备/电池/电池化学品",
+        "有色金属/能源金属/镍"
+      ],
+      "source_type": "sina_futures",
+      "sina_symbol": "NID",
+      "source_label": "新浪外盘期货(LME)",
+      "ready": true
+    },
+    {
+      "id": "ind_018",
+      "wind_code": "LC.GFE",
+      "name": "碳酸锂期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "GFEX碳酸锂（元/吨）",
+      "sw3_list": [
+        "电力设备/电池/锂电池",
+        "电力设备/电池/电池化学品",
+        "有色金属/能源金属/锂"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "LC00.GFE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_019",
+      "wind_code": "NI.SHF",
+      "name": "镍期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "SHFE镍（元/吨）",
+      "sw3_list": [
+        "电力设备/电池/锂电池",
+        "电力设备/电池/电池化学品",
+        "有色金属/能源金属/镍"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "NI00.SHF",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_020",
+      "wind_code": "S0147010",
+      "name": "LME三个月铜收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "美元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价:LME3个月铜（美元/吨）",
+      "sw3_list": [
+        "有色金属/工业金属/铜"
+      ],
+      "source_type": "sina_futures",
+      "sina_symbol": "CAD",
+      "source_label": "新浪外盘期货(LME)",
+      "ready": true
+    },
+    {
+      "id": "ind_021",
+      "wind_code": "S0147007",
+      "name": "LME三个月铝收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "美元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价:LME3个月铝（美元/吨）",
+      "sw3_list": [
+        "有色金属/工业金属/铝"
+      ],
+      "source_type": "sina_futures",
+      "sina_symbol": "AHD",
+      "source_label": "新浪外盘期货(LME)",
+      "ready": true
+    },
+    {
+      "id": "ind_022",
+      "wind_code": "AO.SHF",
+      "name": "氧化铝期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "SHFE氧化铝（元/吨）",
+      "sw3_list": [
+        "有色金属/工业金属/铝"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "AO00.SHF",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_023",
+      "wind_code": "S0029758",
+      "name": "LME三个月锌收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "美元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(电子盘):LME3个月锌（美元/吨）",
+      "sw3_list": [
+        "有色金属/工业金属/铅锌"
+      ],
+      "source_type": "sina_futures",
+      "sina_symbol": "ZSD",
+      "source_label": "新浪外盘期货(LME)",
+      "ready": true
+    },
+    {
+      "id": "ind_024",
+      "wind_code": "S0147009",
+      "name": "LME三个月铅收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价:LME3个月铅",
+      "sw3_list": [
+        "有色金属/工业金属/铅锌"
+      ],
+      "source_type": "sina_futures",
+      "sina_symbol": "PBD",
+      "source_label": "新浪外盘期货(LME)",
+      "ready": true
+    },
+    {
+      "id": "ind_025",
+      "wind_code": "S0031878",
+      "name": "锌连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):锌（元/吨）",
+      "sw3_list": [
+        "有色金属/工业金属/铅锌"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "ZN00.SHF",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_026",
+      "wind_code": "S0200869",
+      "name": "南华铅指数",
+      "weekly_rule": "日转周末",
+      "unit": "点",
+      "scale": 1.0,
+      "orig_desc": "南华铅指数（点）",
+      "sw3_list": [
+        "有色金属/工业金属/铅锌"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "NHPBI.SL",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_index",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_027",
+      "wind_code": "S0069669",
+      "name": "COMEX黄金连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "美元/盎司",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):COMEX黄金（美元/盎司）",
+      "sw3_list": [
+        "有色金属/贵金属/黄金"
+      ],
+      "source_type": "sina_futures",
+      "sina_symbol": "GC",
+      "source_label": "新浪外盘期货(COMEX)",
+      "ready": true
+    },
+    {
+      "id": "ind_028",
+      "wind_code": "S0031868",
+      "name": "黄金期货收盘价（连三）",
+      "weekly_rule": "日转周均",
+      "unit": "元/克",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连三):黄金（元/克）",
+      "sw3_list": [
+        "有色金属/贵金属/黄金"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "AU00.SHF",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_029",
+      "wind_code": "S6949588",
+      "name": "中国稀土价格指数",
+      "weekly_rule": "日转周末",
+      "unit": "2010年=100",
+      "scale": 1.0,
+      "orig_desc": "中国:价格指数:稀土（2010年=100）",
+      "sw3_list": [
+        "有色金属/小金属/稀土",
+        "有色金属/金属新材料/磁性材料"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_030",
+      "wind_code": "S5101377",
+      "name": "秦皇岛港动力煤平仓价（Q5500）",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "中国:秦皇岛港:平仓价:动力末煤(Q5500,山西产)（元/吨）",
+      "sw3_list": [
+        "煤炭/煤炭开采/动力煤",
+        "建筑材料/水泥/水泥制造",
+        "公用事业/电力/火力发电"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_031",
+      "wind_code": "S0179528",
+      "name": "焦煤连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):焦煤（元/吨）",
+      "sw3_list": [
+        "煤炭/煤炭开采/焦煤",
+        "煤炭/焦炭Ⅱ/焦炭Ⅲ"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "JM00.DCE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_032",
+      "wind_code": "S0200875",
+      "name": "南华焦煤指数",
+      "weekly_rule": "日转周末",
+      "unit": "点",
+      "scale": 1.0,
+      "orig_desc": "南华焦煤指数（点）",
+      "sw3_list": [
+        "煤炭/煤炭开采/焦煤",
+        "煤炭/焦炭Ⅱ/焦炭Ⅲ"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "NHJMI.SL",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_index",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_033",
+      "wind_code": "S0149294",
+      "name": "焦炭连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):焦炭（元/吨）",
+      "sw3_list": [
+        "煤炭/煤炭开采/焦煤",
+        "煤炭/焦炭Ⅱ/焦炭Ⅲ"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "J00.DCE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_034",
+      "wind_code": "S0200868",
+      "name": "南华焦炭指数",
+      "weekly_rule": "日转周末",
+      "unit": "点",
+      "scale": 1.0,
+      "orig_desc": "南华焦炭指数（点）",
+      "sw3_list": [
+        "煤炭/焦炭Ⅱ/焦炭Ⅲ"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "NHCKI.SL",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_index",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_035",
+      "wind_code": "S0186247",
+      "name": "铁矿石连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):铁矿石（元/吨）",
+      "sw3_list": [
+        "钢铁/冶钢原料/铁矿石"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "I00.DCE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_036",
+      "wind_code": "S0110152",
+      "name": "全国铁矿石港口库存量",
+      "weekly_rule": "原生周度",
+      "unit": "万吨",
+      "scale": 1.0,
+      "orig_desc": "中国:港口库存量:铁矿石（万吨）",
+      "sw3_list": [
+        "钢铁/冶钢原料/铁矿石"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_037",
+      "wind_code": "S5713307",
+      "name": "全国主要钢厂螺纹钢周产量",
+      "weekly_rule": "原生周度",
+      "unit": "万吨",
+      "scale": 1.0,
+      "orig_desc": "中国:产量:螺纹钢:主要钢厂（万吨）",
+      "sw3_list": [
+        "钢铁/冶钢原料/铁矿石",
+        "钢铁/普钢/长材"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_038",
+      "wind_code": "S0074728",
+      "name": "螺纹钢连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):螺纹钢（元/吨）",
+      "sw3_list": [
+        "钢铁/普钢/长材"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "RB00.SHF",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_039",
+      "wind_code": "S5707600",
+      "name": "唐山钢坯库存量",
+      "weekly_rule": "原生周度",
+      "unit": "万吨",
+      "scale": 1.0,
+      "orig_desc": "中国:唐山:库存量:钢坯（万吨）",
+      "sw3_list": [
+        "钢铁/普钢/长材"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_040",
+      "wind_code": "S5714972",
+      "name": "全国钢坯价格",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "中国:价格:钢坯（元/吨）",
+      "sw3_list": [
+        "钢铁/普钢/长材"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_041",
+      "wind_code": "S0269046",
+      "name": "纯碱连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):纯碱（元/吨）",
+      "sw3_list": [
+        "基础化工/化学原料/纯碱",
+        "建筑材料/玻璃玻纤/玻璃制造"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "SA00.CZC",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_042",
+      "wind_code": "S0177554",
+      "name": "玻璃连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):玻璃（元/吨）",
+      "sw3_list": [
+        "基础化工/化学原料/纯碱",
+        "建筑材料/玻璃玻纤/玻璃制造"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "FG00.CZC",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_043",
+      "wind_code": "S5446174",
+      "name": "江浙涤纶长丝下游织机开工率",
+      "weekly_rule": "原生周度",
+      "unit": "%",
+      "scale": 1.0,
+      "orig_desc": "中国:江浙地区:开工率:涤纶长丝:下游织机（%）",
+      "sw3_list": [
+        "基础化工/化学纤维/涤纶"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_044",
+      "wind_code": "S0031879",
+      "name": "精对苯二甲酸(PTA)连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):精对苯二甲酸(PTA)（元/吨）",
+      "sw3_list": [
+        "基础化工/化学纤维/涤纶"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "TA00.CZC",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_045",
+      "wind_code": "PF.CZC",
+      "name": "短纤期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "CZCE短纤（元/吨）",
+      "sw3_list": [
+        "基础化工/化学纤维/涤纶"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "PF00.CZC",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_046",
+      "wind_code": "PX.CZC",
+      "name": "对二甲苯期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "CZCE对二甲苯（元/吨）",
+      "sw3_list": [
+        "基础化工/化学纤维/涤纶"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "PX00.CZC",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_047",
+      "wind_code": "UR.CZC",
+      "name": "尿素期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "CZCE尿素（元/吨）",
+      "sw3_list": [
+        "基础化工/农化制品/氮肥"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "UR00.CZC",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_048",
+      "wind_code": "S0031881",
+      "name": "天然橡胶连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):天然橡胶（元/吨）",
+      "sw3_list": [
+        "汽车/汽车零部件/轮胎轮毂"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "RU00.SHF",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_049",
+      "wind_code": "S6126411",
+      "name": "乘用车当周日均批发量",
+      "weekly_rule": "当周日均",
+      "unit": "辆",
+      "scale": 1.0,
+      "orig_desc": "中国:日均销量(当周,厂家批发):乘用车（辆）",
+      "sw3_list": [
+        "汽车/汽车零部件/轮胎轮毂"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_050",
+      "wind_code": "BR.SHF",
+      "name": "丁二烯橡胶期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "SHFE丁二烯橡胶（元/吨）",
+      "sw3_list": [
+        "汽车/汽车零部件/轮胎轮毂"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "BR00.SHF",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_051",
+      "wind_code": "D1081308",
+      "name": "全国水泥发运率",
+      "weekly_rule": "原生周度",
+      "unit": "%",
+      "scale": 1.0,
+      "orig_desc": "中国:发运率:水泥（%）",
+      "sw3_list": [
+        "建筑材料/水泥/水泥制造"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_052",
+      "wind_code": "S5914515",
+      "name": "中国水泥价格指数",
+      "weekly_rule": "日转周末",
+      "unit": "点",
+      "scale": 1.0,
+      "orig_desc": "中国:水泥价格指数（点）",
+      "sw3_list": [
+        "建筑材料/水泥/水泥制造"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_053",
+      "wind_code": "S0200872",
+      "name": "南华玻璃指数",
+      "weekly_rule": "日转周末",
+      "unit": "点",
+      "scale": 1.0,
+      "orig_desc": "南华玻璃指数（点）",
+      "sw3_list": [
+        "建筑材料/玻璃玻纤/玻璃制造"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "NHFGI.SL",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_index",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_054",
+      "wind_code": "S5110944",
+      "name": "三峡水库入库流量",
+      "weekly_rule": "日转周均",
+      "unit": "立方米/秒",
+      "scale": 1.0,
+      "orig_desc": "中国:流量(入库):水库站:三峡（立方米/秒）",
+      "sw3_list": [
+        "公用事业/电力/火力发电",
+        "公用事业/电力/水力发电"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_055",
+      "wind_code": "W9532619",
+      "name": "全国邮政快递揽收量",
+      "weekly_rule": "原生周度",
+      "unit": "亿件",
+      "scale": 1.0,
+      "orig_desc": "中国:揽收量:邮政快递（亿件）",
+      "sw3_list": [
+        "交通运输/物流/快递"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_056",
+      "wind_code": "S0114089",
+      "name": "上海出口集装箱运价指数（SCFI）",
+      "weekly_rule": "原生周度",
+      "unit": "2009年10月16日=1000",
+      "scale": 1.0,
+      "orig_desc": "中国:上海出口集装箱运价指数:综合指数（2009年10月16日=1000）",
+      "sw3_list": [
+        "交通运输/航运港口/航运",
+        "交通运输/航运港口/港口"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_057",
+      "wind_code": "S0031550",
+      "name": "波罗的海干散货指数（BDI）",
+      "weekly_rule": "日转周末",
+      "unit": "点",
+      "scale": 1.0,
+      "orig_desc": "波罗的海干散货指数(BDI)（点）",
+      "sw3_list": [
+        "交通运输/航运港口/航运",
+        "交通运输/航运港口/港口"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_058",
+      "wind_code": "S0031870",
+      "name": "燃料油连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):燃料油（元/吨）",
+      "sw3_list": [
+        "交通运输/航运港口/航运"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "FU00.SHF",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_059",
+      "wind_code": "EC.INE",
+      "name": "集运指数(欧线)期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "点",
+      "scale": 1.0,
+      "orig_desc": "INE集运指数(欧线)（点）",
+      "sw3_list": [
+        "交通运输/航运港口/航运"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "EC00.INE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_060",
+      "wind_code": "Z0164070",
+      "name": "国内航班执行架次（不含港澳台）",
+      "weekly_rule": "日转周合计",
+      "unit": "架次",
+      "scale": 1.0,
+      "orig_desc": "中国:执行航班数量:国内航班(不含港澳台)（架次）",
+      "sw3_list": [
+        "交通运输/航空机场/航空运输",
+        "交通运输/航空机场/机场",
+        "社会服务/酒店餐饮/酒店"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_061",
+      "wind_code": "S0031525",
+      "name": "布伦特原油连续期货结算价",
+      "weekly_rule": "日转周末",
+      "unit": "美元/桶",
+      "scale": 1.0,
+      "orig_desc": "期货结算价(连续):布伦特原油（美元/桶）",
+      "sw3_list": [
+        "交通运输/航空机场/航空运输"
+      ],
+      "source_type": "sina_futures",
+      "sina_symbol": "OIL",
+      "source_label": "新浪外盘期货(ICE)",
+      "ready": true
+    },
+    {
+      "id": "ind_062",
+      "wind_code": "S5021738",
+      "name": "自繁自养生猪养殖利润",
+      "weekly_rule": "原生周度",
+      "unit": "元/头",
+      "scale": 1.0,
+      "orig_desc": "中国:养殖利润:自繁自养生猪（元/头）",
+      "sw3_list": [
+        "农林牧渔/养殖业/生猪养殖"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_063",
+      "wind_code": "S0031865",
+      "name": "豆粕连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):豆粕（元/吨）",
+      "sw3_list": [
+        "农林牧渔/养殖业/生猪养殖",
+        "农林牧渔/养殖业/肉鸡养殖",
+        "农林牧渔/渔业/水产养殖",
+        "农林牧渔/饲料/畜禽饲料",
+        "农林牧渔/农产品加工/粮油加工"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "M00.DCE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_064",
+      "wind_code": "S0031876",
+      "name": "黄玉米连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):黄玉米（元/吨）",
+      "sw3_list": [
+        "农林牧渔/养殖业/生猪养殖",
+        "农林牧渔/养殖业/肉鸡养殖",
+        "农林牧渔/饲料/畜禽饲料",
+        "农林牧渔/种植业/粮食种植",
+        "农林牧渔/农产品加工/粮油加工"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "C00.DCE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_065",
+      "wind_code": "LH.DCE",
+      "name": "生猪期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "DCE 生猪（元/吨）",
+      "sw3_list": [
+        "农林牧渔/养殖业/生猪养殖"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "LH00.DCE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_066",
+      "wind_code": "S0200874",
+      "name": "南华菜籽粕指数",
+      "weekly_rule": "日转周末",
+      "unit": "点",
+      "scale": 1.0,
+      "orig_desc": "南华菜籽粕指数（点）",
+      "sw3_list": [
+        "农林牧渔/渔业/水产养殖",
+        "农林牧渔/饲料/畜禽饲料"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "NHRMI.SL",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_index",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_067",
+      "wind_code": "S0143880",
+      "name": "主产区生鲜乳平均价",
+      "weekly_rule": "原生周度",
+      "unit": "元/公斤",
+      "scale": 1.0,
+      "orig_desc": "中国:主产区:平均价:生鲜乳（元/公斤）",
+      "sw3_list": [
+        "食品饮料/饮料乳品/乳品"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_068",
+      "wind_code": "S6707054",
+      "name": "海南旅游消费价格总指数",
+      "weekly_rule": "原生周度",
+      "unit": "点",
+      "scale": 1.0,
+      "orig_desc": "海南旅游消费价格指数:总指数（点）",
+      "sw3_list": [
+        "社会服务/酒店餐饮/酒店"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_069",
+      "wind_code": "S0106875",
+      "name": "国产维生素E市场报价（50%）",
+      "weekly_rule": "日转周末",
+      "unit": "元/千克",
+      "scale": 1.0,
+      "orig_desc": "中国:市场报价:维生素E(50%,国产)（元/千克）",
+      "sw3_list": [
+        "医药生物/化学制药/原料药"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_070",
+      "wind_code": "M0075992",
+      "name": "融资融券余额",
+      "weekly_rule": "日转周末",
+      "unit": "亿元",
+      "scale": 1.0,
+      "orig_desc": "中国:融资融券余额（亿元）",
+      "sw3_list": [
+        "非银金融/证券Ⅱ/证券Ⅲ"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_071",
+      "wind_code": "M0075989",
+      "name": "融资融券交易金额",
+      "weekly_rule": "日转周均",
+      "unit": "亿元",
+      "scale": 1.0,
+      "orig_desc": "中国:融资融券交易金额（亿元）",
+      "sw3_list": [
+        "非银金融/证券Ⅱ/证券Ⅲ"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_072",
+      "wind_code": "881001.WI",
+      "name": "万得全A成交额",
+      "weekly_rule": "日转周均",
+      "unit": "亿元",
+      "scale": 1e-08,
+      "orig_desc": "万得全A（元）",
+      "sw3_list": [
+        "非银金融/证券Ⅱ/证券Ⅲ"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "883957.TI",
+      "ifind_hq_field": "amount",
+      "ifind_xla_field": "ths_trans_amt_index",
+      "source_label": "iFinD(同花顺全A)",
+      "ready": true
+    },
+    {
+      "id": "ind_073",
+      "wind_code": "S0059749",
+      "name": "中债国债到期收益率:10年",
+      "weekly_rule": "日转周末",
+      "unit": "%",
+      "scale": 1.0,
+      "orig_desc": "中债国债到期收益率:10年（%）",
+      "sw3_list": [
+        "非银金融/保险Ⅱ/保险Ⅲ"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_074",
+      "wind_code": "S0059752",
+      "name": "中债国债到期收益率:30年",
+      "weekly_rule": "日转周末",
+      "unit": "%",
+      "scale": 1.0,
+      "orig_desc": "中债国债到期收益率:30年（%）",
+      "sw3_list": [
+        "非银金融/保险Ⅱ/保险Ⅲ"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_075",
+      "wind_code": "V.DCE",
+      "name": "PVC期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "DCE PVC（元/吨）",
+      "sw3_list": [
+        "基础化工/化学原料/氯碱"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "V00.DCE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_076",
+      "wind_code": "SH.CZC",
+      "name": "烧碱期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "CZCE烧碱（元/吨）",
+      "sw3_list": [
+        "基础化工/化学原料/氯碱"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "SH00.CZC",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_077",
+      "wind_code": "S0031875",
+      "name": "黄大豆1号连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):黄大豆1号（元/吨）",
+      "sw3_list": [
+        "农林牧渔/种植业/粮食种植"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "A00.DCE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_078",
+      "wind_code": "S0031866",
+      "name": "棕榈油连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):棕榈油（元/吨）",
+      "sw3_list": [
+        "农林牧渔/农产品加工/粮油加工"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "P00.DCE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_079",
+      "wind_code": "S0031867",
+      "name": "黄大豆2号连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):黄大豆2号（元/吨）",
+      "sw3_list": [
+        "农林牧渔/农产品加工/粮油加工"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "B00.DCE",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_080",
+      "wind_code": "S0031873",
+      "name": "菜籽油连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):菜籽油（元/吨）",
+      "sw3_list": [
+        "农林牧渔/农产品加工/粮油加工"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "OI00.CZC",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_081",
+      "wind_code": "PK.CZC",
+      "name": "花生期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "CZCE花生（元/吨）",
+      "sw3_list": [
+        "农林牧渔/农产品加工/粮油加工"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "PK00.CZC",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_082",
+      "wind_code": "S0031871",
+      "name": "棉花连续期货收盘价",
+      "weekly_rule": "日转周均",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):棉花（元/吨）",
+      "sw3_list": [
+        "纺织服饰/纺织制造/棉纺"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "CF00.CZC",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_083",
+      "wind_code": "CY.CZC",
+      "name": "棉纱期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "CZCE棉纱（元/吨）",
+      "sw3_list": [
+        "纺织服饰/纺织制造/棉纺"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "CY00.CZC",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_084",
+      "wind_code": "S0069670",
+      "name": "COMEX白银连续期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(连续):COMEX银",
+      "sw3_list": [
+        "有色金属/贵金属/白银"
+      ],
+      "source_type": "sina_futures",
+      "sina_symbol": "SI",
+      "source_label": "新浪外盘期货(COMEX)",
+      "ready": true
+    },
+    {
+      "id": "ind_085",
+      "wind_code": "S0200871",
+      "name": "南华白银指数",
+      "weekly_rule": "日转周末",
+      "unit": "点",
+      "scale": 1.0,
+      "orig_desc": "南华白银指数（点）",
+      "sw3_list": [
+        "有色金属/贵金属/白银"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "NHAGI.SL",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_index",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_086",
+      "wind_code": "S0029766",
+      "name": "LME三个月锡收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "美元/吨",
+      "scale": 1.0,
+      "orig_desc": "期货收盘价(电子盘):LME3个月锡（美元/吨）",
+      "sw3_list": [
+        "有色金属/小金属/其他小金属"
+      ],
+      "source_type": "sina_futures",
+      "sina_symbol": "SND",
+      "source_label": "新浪外盘期货(LME)",
+      "ready": true
+    },
+    {
+      "id": "ind_087",
+      "wind_code": "SN.SHF",
+      "name": "锡期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "SHFE锡（元/吨）",
+      "sw3_list": [
+        "有色金属/小金属/其他小金属"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "SN00.SHF",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_088",
+      "wind_code": "S5502183",
+      "name": "中国白卡纸价格指数",
+      "weekly_rule": "原生周度",
+      "unit": "2013年1月1日=100",
+      "scale": 1.0,
+      "orig_desc": "中国:价格指数:白卡纸（2013年1月1日=100）",
+      "sw3_list": [
+        "轻工制造/造纸/大宗用纸",
+        "轻工制造/包装印刷/纸包装"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_089",
+      "wind_code": "S5502157",
+      "name": "玖龙纸业瓦楞纸出厂均价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "中国:出厂平均价:瓦楞纸:玖龙纸业（元/吨）",
+      "sw3_list": [
+        "轻工制造/造纸/大宗用纸",
+        "轻工制造/包装印刷/纸包装"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    },
+    {
+      "id": "ind_090",
+      "wind_code": "SP.SHF",
+      "name": "纸浆期货收盘价",
+      "weekly_rule": "日转周末",
+      "unit": "元/吨",
+      "scale": 1.0,
+      "orig_desc": "SHFE纸浆（元/吨）",
+      "sw3_list": [
+        "轻工制造/造纸/大宗用纸"
+      ],
+      "source_type": "ifind_hq",
+      "ifind_code": "SP00.SHF",
+      "ifind_hq_field": "close",
+      "ifind_xla_field": "ths_close_price_future",
+      "source_label": "iFinD",
+      "ready": true
+    },
+    {
+      "id": "ind_091",
+      "wind_code": "S2707380",
+      "name": "30大中城市商品房成交面积",
+      "weekly_rule": "日转周合计",
+      "unit": "万平方米",
+      "scale": 1.0,
+      "orig_desc": "中国:30大中城市:成交面积:商品房（万平方米）",
+      "sw3_list": [
+        "房地产/房地产开发/住宅开发",
+        "房地产/房地产服务/房产租赁经纪"
+      ],
+      "source_type": "ifind_edb",
+      "ifind_edb_id": "",
+      "source_label": "iFinD EDB（待补ID）",
+      "ready": false
+    }
+  ]
+}

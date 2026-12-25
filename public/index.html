@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>申万三级行业周度景气监测</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell intro">
+      <div>
+        <h1>申万三级行业周度景气监测</h1>
+        <p class="subtitle">覆盖22个申万一级、60个申万三级行业的高频周度景气追踪（2026年初至今）</p>
+      </div>
+      <div class="asof" aria-live="polite">
+        <span class="asof-label">数据截至</span>
+        <strong id="meta-through" class="tabular">正在加载</strong>
+        <span id="meta-published" class="asof-sub tabular">正在读取周度快照…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- 顶部状态摘要条 -->
+    <section class="kpi-strip" aria-label="指标概览">
+      <div class="kpi-card">
+        <span class="kpi-label">已接入实测指标</span>
+        <strong id="kpi-ready" class="kpi-val tabular">--</strong>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">最新周环比上行</span>
+        <strong id="kpi-up" class="kpi-val kpi-up tabular">--</strong>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">最新周环比下行</span>
+        <strong id="kpi-down" class="kpi-val kpi-down tabular">--</strong>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">待补 iFinD EDB 指标</span>
+        <strong id="kpi-pending" class="kpi-val kpi-muted tabular">--</strong>
+      </div>
+    </section>
+
+    <!-- 筛选与查询工具栏（沿用宽基ETF白色圆角卡片规范） -->
+    <section class="toolbar" aria-label="行业与日期筛选">
+      <div class="toolbar-row">
+        <div class="control-group">
+          <label for="filter-sw1">申万一级</label>
+          <select id="filter-sw1" disabled><option value="">全部一级行业 (22)</option></select>
+        </div>
+        <div class="control-group">
+          <label for="filter-sw2">申万二级</label>
+          <select id="filter-sw2" disabled><option value="">全部二级行业</option></select>
+        </div>
+        <div class="control-group">
+          <label for="filter-sw3">申万三级</label>
+          <select id="filter-sw3" disabled><option value="">全部三级行业</option></select>
+        </div>
+        <div class="control-group search-group">
+          <label for="filter-search">关键词</label>
+          <input id="filter-search" type="search" placeholder="搜行业 / 指标 / 代码…" disabled>
+        </div>
+      </div>
+
+      <div class="toolbar-row toolbar-row-bottom">
+        <div class="control-group">
+          <label for="filter-week">查看周度</label>
+          <select id="filter-week" disabled><option value="">最新周</option></select>
+          <button id="btn-latest" type="button" class="btn-secondary" disabled>回到最新</button>
+          <button id="btn-reset" type="button" class="btn-secondary" disabled>重置筛选</button>
+        </div>
+        <div class="control-group toggle-group">
+          <label class="checkbox-label">
+            <input id="toggle-pending" type="checkbox">
+            <span>同时显示待补 EDB 指标</span>
+          </label>
+          <span id="range-info" class="range tabular">加载中…</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 共享图例条 -->
+    <section class="legend" aria-label="图表图例">
+      <div class="legend-items">
+        <span class="legend-item"><i class="swatch swatch-bar"></i>周度环比变动（左轴）</span>
+        <span class="legend-item"><i class="swatch swatch-line"></i>指标周度水平（右轴）</span>
+        <span class="legend-item"><i class="swatch swatch-ring"></i>查看周节点</span>
+      </div>
+      <div id="count-info" class="legend-unit tabular">共 -- 个指标</div>
+    </section>
+
+    <!-- 2列响应式 Canvas 图表网格 -->
+    <section id="charts-grid" class="charts" aria-live="polite">
+      <div class="empty-state">正在读取周度景气数据…</div>
+    </section>
+
+    <!-- 底部三段式标准文档区域 -->
+    <footer class="doc-footer">
+      <section class="method">
+        <h3>数据说明</h3>
+        <p>1. 本看板追踪申万三级行业高频周度景气指标，当前时间范围为 2026 年初至今（后续可按需扩展至 3–5 年历史）。</p>
+        <p>2. 所有原始序列按指标业务口径分别执行五种周度归并：<strong>日转周末</strong>（取该周最后有效交易日值）、<strong>日转周均</strong>（取该周有效交易日算术均值）、<strong>日转周合计</strong>（取该周累计值）、<strong>原生周度</strong>与<strong>当周日均</strong>。</p>
+        <p>3. 图表左轴红柱表示相邻观测周的环比变动（正红负绿/红柱直观呈现变动幅度），右轴蓝线表示指标当周绝对水平；紫色圆圈及横轴紫底标签高亮当前选中的查看周。</p>
+        <p>4. 缺失或尚未配置 iFinD EDB 编码的指标均以空白/待补状态明确标注，绝不填零或使用未经核实的替代数据。</p>
+      </section>
+
+      <section class="notice">
+        <h3>数据来源与更新机制</h3>
+        <p>国内商品期货连续合约、南华商品指数、全 A 成交额及中观 EDB 指标来源于<strong>同花顺 iFinD</strong>；外盘商品期货（LME 工业金属、COMEX 贵金属、ICE 布伦特原油）采用新浪外盘期货日度收盘数据补充。</p>
+        <p>每周日由本地一键命令行程序（<code>周日一键更新.bat</code>）交互登录 iFinD 增量拉取当周数据、校验并生成静态 JSON 快照，经 GitHub Pages 发布供中国大陆无代理直连访问。</p>
+      </section>
+
+      <section class="notice risk">
+        <h3>风险提示</h3>
+        <p>本页面仅用于中观行业高频景气数据的客观整理与研究跟踪，不构成任何证券投资建议。期货价格仅反映市场价格预期，换月期间可能存在基差跳点；不同行业、现货与期货口径不可直接拼接，请结合上下游成本与盈利传导关系审慎解读。</p>
+      </section>
+    </footer>
+  </main>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <script src="dashboard.js"></script>
+</body>
+</html>
