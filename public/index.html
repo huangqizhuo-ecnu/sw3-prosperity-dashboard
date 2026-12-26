@@ -37,8 +37,8 @@
         <strong id="kpi-down" class="kpi-val kpi-down tabular">--</strong>
       </div>
       <div class="kpi-card">
-        <span class="kpi-label">待补 iFinD EDB 指标</span>
-        <strong id="kpi-pending" class="kpi-val kpi-muted tabular">--</strong>
+        <span class="kpi-label">覆盖申万三级行业</span>
+        <strong id="kpi-sw3" class="kpi-val tabular">--</strong>
       </div>
     </section>
 
@@ -71,9 +71,9 @@
           <button id="btn-reset" type="button" class="btn-secondary" disabled>重置筛选</button>
         </div>
         <div class="control-group toggle-group">
-          <label class="checkbox-label">
+          <label id="toggle-pending-wrap" class="checkbox-label" hidden>
             <input id="toggle-pending" type="checkbox">
-            <span>同时显示待补 EDB 指标</span>
+            <span>显示暂缺数据指标</span>
           </label>
           <span id="range-info" class="range tabular">加载中…</span>
         </div>
@@ -102,13 +102,13 @@
         <p>1. 本看板追踪申万三级行业高频周度景气指标，当前时间范围为 2026 年初至今（后续可按需扩展至 3–5 年历史）。</p>
         <p>2. 所有原始序列按指标业务口径分别执行五种周度归并：<strong>日转周末</strong>（取该周最后有效交易日值）、<strong>日转周均</strong>（取该周有效交易日算术均值）、<strong>日转周合计</strong>（取该周累计值）、<strong>原生周度</strong>与<strong>当周日均</strong>。</p>
         <p>3. 图表左轴红柱表示相邻观测周的环比变动（正红负绿/红柱直观呈现变动幅度），右轴蓝线表示指标当周绝对水平；紫色圆圈及横轴紫底标签高亮当前选中的查看周。</p>
-        <p>4. 缺失或尚未配置 iFinD EDB 编码的指标均以空白/待补状态明确标注，绝不填零或使用未经核实的替代数据。</p>
+        <p>4. 所有指标均严格采用原始 Wind 编码与口径，缺失观测日保持空白，绝不填零或使用未经核实的替代数据。</p>
       </section>
 
       <section class="notice">
         <h3>数据来源与更新机制</h3>
-        <p>国内商品期货连续合约、南华商品指数、全 A 成交额及中观 EDB 指标来源于<strong>同花顺 iFinD</strong>；外盘商品期货（LME 工业金属、COMEX 贵金属、ICE 布伦特原油）采用新浪外盘期货日度收盘数据补充。</p>
-        <p>每周日由本地一键命令行程序（<code>周日一键更新.bat</code>）交互登录 iFinD 增量拉取当周数据、校验并生成静态 JSON 快照，经 GitHub Pages 发布供中国大陆无代理直连访问。</p>
+        <p>全部 91 项指标（含万得全 A 成交额、国内外商品期货连续合约、南华商品指数及中观行业 EDB 指标）均统一来源于<strong>Wind 终端 / Wind Excel 插件（行情与 EDB）</strong>。</p>
+        <p>每周日保持本地 Wind 终端登录，双击运行 <code>周日一键更新.bat</code> 即可增量拉取当周数据、自动完成周度归并与质量校验，生成静态 JSON 快照并自动推送至 GitHub Pages，供中国大陆无代理直连访问。</p>
       </section>
 
       <section class="notice risk">

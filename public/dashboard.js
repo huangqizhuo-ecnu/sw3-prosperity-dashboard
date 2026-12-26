@@ -19,7 +19,7 @@
     kpiReady: document.getElementById('kpi-ready'),
     kpiUp: document.getElementById('kpi-up'),
     kpiDown: document.getElementById('kpi-down'),
-    kpiPending: document.getElementById('kpi-pending'),
+    kpiSw3: document.getElementById('kpi-sw3'),
     sw1: document.getElementById('filter-sw1'),
     sw2: document.getElementById('filter-sw2'),
     sw3: document.getElementById('filter-sw3'),
@@ -27,6 +27,7 @@
     week: document.getElementById('filter-week'),
     btnLatest: document.getElementById('btn-latest'),
     btnReset: document.getElementById('btn-reset'),
+    togglePendingWrap: document.getElementById('toggle-pending-wrap'),
     togglePending: document.getElementById('toggle-pending'),
     rangeInfo: document.getElementById('range-info'),
     countInfo: document.getElementById('count-info'),
@@ -335,7 +336,7 @@
     }
 
     if (!items.length) {
-      els.grid.innerHTML = '<div class="empty-state">当前筛选条件下暂无已接入指标（可勾选“同时显示待补 EDB 指标”查看全部 91 项映射，或重置筛选）。</div>';
+      els.grid.innerHTML = '<div class="empty-state">当前筛选条件下暂无匹配指标，请调整关键词或点击“重置筛选”。</div>';
       return;
     }
 
@@ -364,7 +365,7 @@
           `<div class="card-val">${fmtNum(pt.value)}<span class="card-unit">${series.unit || ''}</span></div>` +
           `<div class="card-chg ${chgCls}">周环比 ${fmtPct(pt.wow_pct)}</div>`;
       } else {
-        metricsBox.innerHTML = `<div class="card-chg chg-flat">待补 EDB ID</div>`;
+        metricsBox.innerHTML = `<div class="card-chg chg-flat">暂缺数据</div>`;
       }
       head.appendChild(metricsBox);
       card.appendChild(head);
@@ -407,8 +408,8 @@
         const pbox = document.createElement('div');
         pbox.className = 'pending-box';
         pbox.innerHTML =
-          `<div>该中观指标尚未配置同花顺 iFinD EDB 编码</div>` +
-          `<div style="font-size:0.78rem">请在 <code>config/edb_mapping.csv</code> 中为 <strong>${series.name}</strong>（原 Wind: ${series.wind_code}）填入 iFinD EDB ID 后运行周日一键更新。</div>`;
+          `<div>该指标当前暂无可用观测值</div>` +
+          `<div style="font-size:0.78rem">Wind 编码：<strong>${series.wind_code}</strong>（${series.name}），请检查 Wind 终端权限或指标停更状态。</div>`;
         card.appendChild(pbox);
       }
 
@@ -485,7 +486,11 @@
       els.kpiReady.textContent = `${m.ready_indicators} / ${m.total_indicators}`;
       els.kpiUp.textContent = `${m.latest_week_up} 项`;
       els.kpiDown.textContent = `${m.latest_week_down} 项`;
-      els.kpiPending.textContent = `${m.pending_edb_indicators} 项`;
+      const sw3Set = new Set((state.data.mappings || []).map(x => x.sw3));
+      els.kpiSw3.textContent = `${sw3Set.size} 个`;
+      if (m.pending_edb_indicators > 0) {
+        els.togglePendingWrap.hidden = false;
+      }
 
       populateSw1();
       populateSw2();

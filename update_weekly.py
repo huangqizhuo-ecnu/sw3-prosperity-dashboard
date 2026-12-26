@@ -1,19 +1,31 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
-申万三级行业周度景气指标 - 周日一键更新与发布编排脚本
+申万三级行业周度景气指标 - 周日一键更新与发布编排脚本（Wind Excel 插件版）
+前提：保持 Wind 终端处于已登录状态。
 用法：
-  python update_weekly.py                  # 默认交互登录 iFinD 拉数 + 聚合校验 + 更新本地网页 JSON
-  python update_weekly.py --push           # 更新完成后自动 git commit & push 到 GitHub Pages
-  python update_weekly.py --mode excel     # 复用本机已登录的 iFinD 终端 + Excel 插件免密更新
+  python update_weekly.py                  # 增量拉取本周 Wind 数据 + 聚合校验 + 更新本地快照
+  python update_weekly.py --push           # 更新完成后自动免密 git commit & push 发布到 GitHub Pages
+  python update_weekly.py --full           # 忽略缓存从 2026-01-01 全量重拉
 """
 import argparse
 import datetime
 import os
+import shutil
 import subprocess
 import sys
 
 PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__))
+
+
+def find_git():
+    g = shutil.which('git')
+    if g:
+        return g
+    cand = os.path.join(os.environ.get('LOCALAPPDATA', ''), 'Programs', 'Git', 'cmd', 'git.exe')
+    if os.path.exists(cand):
+        return cand
+    raise FileNotFoundError('未找到 git.exe，请检查 Git 安装。')
 
 
 def run_step(cmd, desc):
@@ -24,29 +36,33 @@ def run_step(cmd, desc):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='周日一键更新申万三级行业周度景气看板')
-    parser.add_argument('--mode', choices=['ifindpy', 'excel', 'sina-only'], default='ifindpy')
+    parser = argparse.ArgumentParser(description='周日一键更新申万三级行业周度景气看板（Wind 版）')
     parser.add_argument('--end-date', default=datetime.date.today().isoformat())
+    parser.add_argument('--full', action='store_true', help='从起始日期全量重拉')
     parser.add_argument('--push', action='store_true', help='校验通过后自动 git commit & push 发布到 GitHub Pages')
     args = parser.parse_args()
 
     py = sys.executable
-    run_step([py, 'fetch_data.py', '--mode', args.mode, '--end-date', args.end_date], '1/3 增量拉取本周指标数据')
+    fetch_cmd = [py, 'fetch_data.py', '--end-date', args.end_date]
+    if args.full:
+        fetch_cmd.append('--full')
+    run_step(fetch_cmd, '1/3 通过已登录的 Wind Excel 插件增量拉取全部 91 项指标')
     run_step([py, 'compute_metrics.py'], '2/3 周度聚合、质量校验并生成公开快照')
 
     if args.push:
-        print('\n>>> 3/3 推送更新至 GitHub Pages')
-        status = subprocess.check_output(['git', 'status', '--porcelain', 'public/api/weekly.json'], cwd=PROJECT_ROOT, text=True).strip()
+        print('\n>>> 3/3 自动免密推送更新至 GitHub Pages')
+        git = find_git()
+        status = subprocess.check_output([git, 'status', '--porcelain', 'public/api/weekly.json'], cwd=PROJECT_ROOT, text=True).strip()
         if not status:
             print('公开快照无实质变化（no-op），无需提交推送。')
         else:
-            run_step(['git', 'add', 'public/api/weekly.json', 'config/edb_mapping.csv', 'config/metrics_catalog.json'], '暂存最新快照')
-            msg = f"data: weekly prosperity update through {args.end_date}"
-            run_step(['git', 'commit', '-m', msg], '提交周度更新')
-            run_step(['git', 'push'], '推送至远端 GitHub 仓库')
-            print('推送成功！GitHub Pages 将在 1-2 分钟内自动刷新线上网页。')
+            run_step([git, 'add', 'public/api/weekly.json', 'config/metrics_catalog.json'], '暂存最新快照')
+            msg = f"data: weekly Wind prosperity update through {args.end_date}"
+            run_step([git, 'commit', '-m', msg], '提交周度更新')
+            run_step([git, 'push'], '推送至远端 GitHub 仓库（SSH Deploy Key 免密）')
+            print('推送成功！GitHub Pages 将在 1 分钟内自动刷新线上网页。')
     else:
-        print('\n>>> 3/3 本地更新已完成（如需推送线上，请加 --push 参数或运行周日一键更新脚本）')
+        print('\n>>> 3/3 本地更新已完成（如需推送线上，请加 --push 或直接双击 周日一键更新.bat）')
 
 
 if __name__ == '__main__':
