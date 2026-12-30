@@ -3,5 +3,8 @@ __pycache__/
 *.tmp
 data/raw/
 data/backups/
+data/logs/
+data/auto_update_state.json
+data/auto_update.lock
 .DS_Store
 Thumbs.db

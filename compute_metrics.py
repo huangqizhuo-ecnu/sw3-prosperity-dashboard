@@ -3,8 +3,10 @@
 """
 申万三级行业周度景气指标 - 周度聚合、质量校验与静态 JSON 快照生成模块（Wind 91 指标版）
 """
+import argparse
 import datetime
 import json
+import math
 import os
 import shutil
 from collections import defaultdict
@@ -14,6 +16,20 @@ from fetch_data import load_catalog, load_raw_cache
 PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__))
 PUBLIC_JSON = os.path.join(PROJECT_ROOT, 'public', 'api', 'weekly.json')
 BACKUP_DIR = os.path.join(PROJECT_ROOT, 'data', 'backups')
+
+
+def get_default_cutoff_date(ref_date=None):
+    """返回最近一个完整周的周日（ISO YYYY-MM-DD）。
+    - 若当天为周日，返回当天；
+    - 若当天为周一~周六，返回刚过去的周日，防止周中补跑把未完整周（尤其是日转周合计）写入快照。
+    """
+    d = ref_date or datetime.date.today()
+    if isinstance(d, str):
+        d = datetime.date.fromisoformat(d)
+    if d.weekday() == 6:  # Sunday
+        return d.isoformat()
+    last_sunday = d - datetime.timedelta(days=d.weekday() + 1)
+    return last_sunday.isoformat()
 
 
 def aggregate_to_weekly(points, rule):
@@ -64,8 +80,11 @@ def aggregate_to_weekly(points, rule):
 
 def validate_snapshot(snapshot):
     today = datetime.date.today().isoformat()
+    cutoff = snapshot.get('meta', {}).get('cutoff_date')
+    max_allowed = min(today, cutoff) if cutoff else today
     errors = []
     ready_count = 0
+    total = len(snapshot['series'])
     for s in snapshot['series']:
         pts = s['weekly']
         if s['status'] == 'ok':
@@ -76,16 +95,28 @@ def validate_snapshot(snapshot):
             dates = [p['date'] for p in pts]
             if dates != sorted(set(dates)):
                 errors.append(f"{s['id']} dates not strictly increasing")
-            if dates[-1] > today:
-                errors.append(f"{s['id']} contains future date {dates[-1]}")
+            if dates[-1] > max_allowed:
+                errors.append(f"{s['id']} contains date {dates[-1]} beyond allowed {max_allowed}")
+            for p in pts:
+                v = p.get('value')
+                if v is None or not isinstance(v, (int, float)) or math.isnan(v) or math.isinf(v):
+                    errors.append(f"{s['id']} has invalid value {v} on {p['date']}")
+                    break
+                if -2147483648 <= v <= -2146826200:
+                    errors.append(f"{s['id']} contains Excel COM error code {v} on {p['date']}")
+                    break
     if ready_count == 0:
         errors.append("No ready series with valid data; refusing to publish empty snapshot")
+    elif total > 0 and ready_count < int(total * 0.9):
+        errors.append(f"Ready series too low ({ready_count}/{total} < 90%); refusing to overwrite snapshot")
     return errors
 
 
-def build_and_publish():
+def build_and_publish(cutoff_date=None, include_partial_week=False):
     catalog = load_catalog()
     cache = load_raw_cache()
+
+    effective_cutoff = None if include_partial_week else (cutoff_date or get_default_cutoff_date())
 
     series_out = []
     all_week_keys = set()
@@ -95,6 +126,8 @@ def build_and_publish():
     for m in catalog['metrics']:
         raw_entry = cache['series'].get(m['id'])
         pts = raw_entry.get('points', []) if raw_entry else []
+        if effective_cutoff:
+            pts = [p for p in pts if p[0] <= effective_cutoff]
         weekly = aggregate_to_weekly(pts, m['weekly_rule'])
         if weekly:
             status = 'ok'
@@ -151,6 +184,7 @@ def build_and_publish():
             'timezone': 'Asia/Shanghai',
             'published_at': now_bj,
             'through': through_date,
+            'cutoff_date': effective_cutoff,
             'history_start': catalog.get('history_start', '2026-01-01'),
             'total_indicators': len(series_out),
             'ready_indicators': ready_n,
@@ -184,8 +218,17 @@ def build_and_publish():
         json.dump(snapshot, f, ensure_ascii=False, separators=(',', ':'))
     os.replace(tmp_path, PUBLIC_JSON)
 
-    print(f"Published {PUBLIC_JSON} | through={through_date} | ready={ready_n}/{len(series_out)} | weeks={len(all_week_keys)} | up={up_cnt}, down={down_cnt}")
+    print(f"Published {PUBLIC_JSON} | cutoff={effective_cutoff or 'none'} | through={through_date} | ready={ready_n}/{len(series_out)} | weeks={len(all_week_keys)} | up={up_cnt}, down={down_cnt}, flat={flat_cnt}")
+    return snapshot
+
+
+def main():
+    parser = argparse.ArgumentParser(description='周度聚合、质量校验并生成公开 JSON 快照')
+    parser.add_argument('--cutoff-date', default=None, help='截断日期 (YYYY-MM-DD)，默认取最近一个完整周的周日')
+    parser.add_argument('--include-partial-week', action='store_true', help='允许包含当前未结束的自然周数据')
+    args = parser.parse_args()
+    build_and_publish(cutoff_date=args.cutoff_date, include_partial_week=args.include_partial_week)
 
 
 if __name__ == '__main__':
-    build_and_publish()
+    main()
